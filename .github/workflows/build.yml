@@ -12,6 +12,11 @@ on:
     branches:
       - main
 
+# GITHUB_TOKEN is used to check out the code and to push the image to ghcr.io.
+permissions:
+  contents: read
+  packages: write
+
 jobs:
   main:
     runs-on: ubuntu-latest
